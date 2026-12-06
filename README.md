@@ -50,7 +50,7 @@ The system prioritises patients according to their medical severity and maintain
 
 Compile using GCC:
 
-    gcc hospital_system_with_doctors.c -o hospital
+    gcc Hospital_Emergency_Management_System.c -o hospital
 
 Run on Linux:
 
